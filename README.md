@@ -13,7 +13,7 @@ With Azure Container Apps, you can:
 
 ## Get Started
 
-- **Blog**: [Azure Container Apps blog](https://microsoft.github.io/azure-container-apps/) · [Publish a post](_posts/README.md)
+- **Security updates**: [ACA Security Updates](https://microsoft.github.io/azure-container-apps/) · [Publish a post](_posts/README.md)
 - **Latest Updates**: [Pinned monthly update in issues](https://github.com/microsoft/azure-container-apps/issues)
 - **In-flight work**: [External Roadmap](https://github.com/orgs/microsoft/projects/540)
 - **Samples & updates**: [aka.ms/aca/start](https://aka.ms/aca/start)
