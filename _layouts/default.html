@@ -24,7 +24,7 @@
     <div class="shell header-inner">
       <a class="brand" href="{{ '/' | relative_url }}">
         <img class="brand-mark" src="{{ '/assets/container-apps.svg' | relative_url }}" alt="" width="44" height="44">
-        <span>Azure Container Apps<span class="brand-label">The blog</span></span>
+        <span>{{ site.title | escape }}<span class="brand-label">Azure Container Apps</span></span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Posts</a>
