@@ -21,6 +21,21 @@ test("HTML entities are decoded once, preserving nested escapes in links and IDs
   assert.equal(decodeHtml("&amp;lt; &amp;quot; &#39; &amp;"), "&lt; &quot; ' &");
 });
 
+test("the site and feed use security updates branding", () => {
+  for (const file of ["index.html", "archive/index.html", "tags/index.html"]) {
+    const html = read(file);
+    assert.match(html, /<meta property="og:site_name" content="ACA Security Updates">/);
+    assert.match(html, /<span>ACA Security Updates<span class="brand-label">Azure Container Apps<\/span><\/span>/);
+  }
+  assert.match(homepage, /<p class="page-description">Security updates and guidance from the Azure Container Apps team\. Newest first\.<\/p>/);
+  assert.match(read("feed.xml"), /<title type="html">ACA Security Updates<\/title>/);
+  assert.match(read("feed.xml"), /<subtitle>Security updates and guidance from the Azure Container Apps team\.<\/subtitle>/);
+});
+
+test("the welcome post retains its public URL", () => {
+  assert.ok(posts.some((post) => post.url === "/azure-container-apps/2026/11/13/welcome-to-the-container-apps-blog/"));
+});
+
 test("the homepage lists every published post newest first", () => {
   assert.ok(posts.length > 0, "The blog should contain a starter post");
   assert.equal(new Set(posts.map((post) => post.url)).size, posts.length);

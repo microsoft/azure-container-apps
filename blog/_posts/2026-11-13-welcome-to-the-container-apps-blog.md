@@ -1,10 +1,10 @@
 ---
-title: "Welcome to the Azure Container Apps blog"
-description: "A place for product updates, practical guides, and notes from the team."
+title: "Welcome to ACA Security Updates"
+description: "Security updates and guidance from the Azure Container Apps team."
 tags: [community]
 ---
 
-Welcome! This blog brings Azure Container Apps updates and practical guidance together in one place.
+Welcome! This site shares security updates and guidance for Azure Container Apps.
 
 <!--more-->
 
